@@ -1,8 +1,7 @@
 {
   "name": "arban-portfolio",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Source of arbanarfan.com",
   "scripts": {
     "test": "vitest run app",
     "dev": "react-router dev",
@@ -13,10 +12,9 @@
     "build:preview": "vite build --config preview/vite.config.ts",
     "release": "npm run build && npm run check -- --release && wrangler deploy"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "private": "true",
+  "author": "Arban Arfan (https://arbanarfan.com)",
+  "license": "UNLICENSED",
+  "private": true,
   "type": "module",
   "dependencies": {
     "isbot": "^5.2.7",

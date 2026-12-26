@@ -206,7 +206,7 @@ export const projects: Project[] = [
     slug: "codefast-web", title: "CodeFAST Web", category: "Apps", tone: 3,
     text: "An e-learning platform with coding challenges, quizzes, leaderboards and a job portal.",
     stack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"], shot: "codefast-web",
-    live: "https://codefast-web-sigma.vercel.app/", code: "https://github.com/Zakariya0801/codefast-web",
+    live: "https://codefast-web-sigma.vercel.app/", code: "https://github.com/zakariya-srti/codefast-web",
     video: "https://www.linkedin.com/posts/arban-arfan-633790313_codefast-webdevelopment-softwareengineering-activity-7319127006514712576-KOH-/",
     page: {
       role: "Full-stack developer, team project",
